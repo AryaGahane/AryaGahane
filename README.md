@@ -13,11 +13,11 @@
 
 ### 🌱 About Me
 
-- 🎓 Computer Science Engineering student at MIT-WPU.
-- 🍎 Exploring iOS Development with Swift and SwiftUI.
-- 💻 Learning C++, Data Structures & Algorithms.
-- 🎨 Interested in UI/UX Design, Figma and creative problem-solving.
-- ✨ I enjoy turning ideas into meaningful digital experiences.
+- Computer Science Engineering student at MIT-WPU.
+- Exploring iOS Development with Swift and SwiftUI at the iOS Development Centre.
+- Learning C++, Data Structures & Algorithms.
+- Interested in UI/UX Design, Figma and creative problem-solving.
+- I enjoy turning ideas into meaningful digital experiences.
 
 ### 🛠️ Tech Stack
 
