@@ -43,9 +43,9 @@
 
 ### 🤝 Let's Connect
 
-- 💼 [LinkedIn]((https://www.linkedin.com/in/arya-gahane-b12259315/))
-- 📸 [Instagram]((https://www.instagram.com/aryaaagahane/))
-- 📧 [Email](aryagahane67@gmail.com)
+- 💼 [LinkedIn]([https://www.linkedin.com/in/arya-gahane-b12259315/])
+- 📸 [Instagram]([https://www.instagram.com/aryaaagahane/])
+- 📧 [Email](mailto:aryagahane67@gmail.com)
 
 ---
 
