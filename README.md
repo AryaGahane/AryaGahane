@@ -1,16 +1,54 @@
-## Hi there 👋
 
-<!--
-**AryaGahane/AryaGahane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Arya! 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  CSE Student | Developer in Progress | Creative Thinker
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Exploring the intersection of technology, design and creativity.
+</p>
+
+---
+
+### 🌱 About Me
+
+- 🎓 Computer Science Engineering student at MIT-WPU.
+- 🍎 Exploring iOS Development with Swift and SwiftUI.
+- 💻 Learning C++, Data Structures & Algorithms.
+- 🎨 Interested in UI/UX Design, Figma and creative problem-solving.
+- ✨ I enjoy turning ideas into meaningful digital experiences.
+
+### 🛠️ Tech Stack
+
+**Languages & Development**
+
+- C++
+- Swift
+- Python
+- SQL
+- C
+- HTML
+
+**Design & Creative Tools**
+
+- Figma
+- Canva
+
+### 🚀 What I'm Working On
+
+- Exploring iOS app development.
+- Building projects to strengthen my programming skills.
+- Experimenting with creative ideas through technology and design.
+
+### 🤝 Let's Connect
+
+- 💼 [LinkedIn]((https://www.linkedin.com/in/arya-gahane-b12259315/))
+- 📸 [Instagram]((https://www.instagram.com/aryaaagahane/))
+- 📧 [Email](aryagahane67@gmail.com)
+
+---
+
+<p align="center">
+  <i>Learning, building and creating — one step at a time.</i>
+</p>
